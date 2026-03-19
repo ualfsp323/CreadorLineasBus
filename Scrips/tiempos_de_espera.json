@@ -1,0 +1,461 @@
+{
+  "generado_en": "2026-02-26T16:52:38.179Z",
+  "total_paradas": 91,
+  "paradas": [
+    {
+      "id": "478",
+      "nombre": "Rambla, Celia Viñas",
+      "tiempo_espera": "⇅ · Salida en 6 min"
+    },
+    {
+      "id": "420",
+      "nombre": "Federico García Lorca, 9",
+      "tiempo_espera": "8 min"
+    },
+    {
+      "id": "47",
+      "nombre": "Club Náutico",
+      "tiempo_espera": "14 min"
+    },
+    {
+      "id": "94",
+      "nombre": "Terrazas Almadrabillas",
+      "tiempo_espera": "15 min"
+    },
+    {
+      "id": "48",
+      "nombre": "San Miguel",
+      "tiempo_espera": "16 min"
+    },
+    {
+      "id": "49",
+      "nombre": "Villa García",
+      "tiempo_espera": "17 min"
+    },
+    {
+      "id": "133",
+      "nombre": "California",
+      "tiempo_espera": "18 min"
+    },
+    {
+      "id": "313",
+      "nombre": "Cabo de Gata 140",
+      "tiempo_espera": "19 min"
+    },
+    {
+      "id": "134",
+      "nombre": "Cabo de Gata - Zapillo",
+      "tiempo_espera": "20 min"
+    },
+    {
+      "id": "135",
+      "nombre": "Paseo Marítimo - el Palmeral",
+      "tiempo_espera": "21 min"
+    },
+    {
+      "id": "136",
+      "nombre": "Paseo Marítimo - Auditorio",
+      "tiempo_espera": "22 min"
+    },
+    {
+      "id": "137",
+      "nombre": "Paseo Marítimo - Residencia de Mayores",
+      "tiempo_espera": "23 min"
+    },
+    {
+      "id": "138",
+      "nombre": "Paseo Marítimo - Nueva Almería",
+      "tiempo_espera": "25 min"
+    },
+    {
+      "id": "443",
+      "nombre": "Paseo Marítimo - Parque Andarax",
+      "tiempo_espera": "26 min"
+    },
+    {
+      "id": "140",
+      "nombre": "Paseo Marítimo - Río Andarax",
+      "tiempo_espera": "26 min"
+    },
+    {
+      "id": "141",
+      "nombre": "Paseo Marítimo - la Cabaña",
+      "tiempo_espera": "27 min"
+    },
+    {
+      "id": "142",
+      "nombre": "Paseo Marítimo - el Bobar",
+      "tiempo_espera": "28 min"
+    },
+    {
+      "id": "143",
+      "nombre": "Paseo Marítimo - Trafariña",
+      "tiempo_espera": "28 min"
+    },
+    {
+      "id": "144",
+      "nombre": "Universidad",
+      "tiempo_espera": "⇅ · Salida en 9 min"
+    },
+    {
+      "id": "144",
+      "nombre": "Universidad",
+      "tiempo_espera": "⇅ · Salida en 9 min"
+    },
+    {
+      "id": "145",
+      "nombre": "Trafariña",
+      "tiempo_espera": "10 min"
+    },
+    {
+      "id": "147",
+      "nombre": "La Cabaña",
+      "tiempo_espera": "11 min"
+    },
+    {
+      "id": "444",
+      "nombre": "Parque Andarax",
+      "tiempo_espera": "13 min"
+    },
+    {
+      "id": "149",
+      "nombre": "Playa",
+      "tiempo_espera": "13 min"
+    },
+    {
+      "id": "150",
+      "nombre": "Nueva Almería",
+      "tiempo_espera": "⇅ · 14 min"
+    },
+    {
+      "id": "151",
+      "nombre": "Quinto Pino",
+      "tiempo_espera": "15 min"
+    },
+    {
+      "id": "152",
+      "nombre": "Auditorio",
+      "tiempo_espera": "16 min"
+    },
+    {
+      "id": "154",
+      "nombre": "Avenida Mediterráneo - Auditorio",
+      "tiempo_espera": "18 min"
+    },
+    {
+      "id": "511",
+      "nombre": "Avenida Mediterráneo - Adolfo Suárez",
+      "tiempo_espera": "19 min"
+    },
+    {
+      "id": "155",
+      "nombre": "Parque de las Familias",
+      "tiempo_espera": "20 min"
+    },
+    {
+      "id": "456",
+      "nombre": "Antonio Muñoz Zamora 4",
+      "tiempo_espera": "21 min"
+    },
+    {
+      "id": "432",
+      "nombre": "Antonio Muñoz Zamora 28",
+      "tiempo_espera": "22 min"
+    },
+    {
+      "id": "433",
+      "nombre": "Avenida Vega de Acá",
+      "tiempo_espera": "24 min"
+    },
+    {
+      "id": "454",
+      "nombre": "Vega de Acá - Camino de la Goleta",
+      "tiempo_espera": "24 min"
+    },
+    {
+      "id": "417",
+      "nombre": "Alcalde Santiago Martínez Cabrejas",
+      "tiempo_espera": "25 min"
+    },
+    {
+      "id": "483",
+      "nombre": "Espacio Alma",
+      "tiempo_espera": "26 min"
+    },
+    {
+      "id": "488",
+      "nombre": "Calle Acebo",
+      "tiempo_espera": "26 min"
+    },
+    {
+      "id": "388",
+      "nombre": "Estadio Mediterráneo - Centro",
+      "tiempo_espera": "3 min"
+    },
+    {
+      "id": "389",
+      "nombre": "Calle Manuel Azaña, 139",
+      "tiempo_espera": "7 min"
+    },
+    {
+      "id": "58",
+      "nombre": "Avenida Mediterráneo 298",
+      "tiempo_espera": "9 min"
+    },
+    {
+      "id": "59",
+      "nombre": "Avenida Mediterráneo - Carretera de Níjar",
+      "tiempo_espera": "10 min"
+    },
+    {
+      "id": "60",
+      "nombre": "Avenida Mediterráneo - San Luis",
+      "tiempo_espera": "11 min"
+    },
+    {
+      "id": "394",
+      "nombre": "Italia 11",
+      "tiempo_espera": "12 min"
+    },
+    {
+      "id": "392",
+      "nombre": "Italia - Parque",
+      "tiempo_espera": "14 min"
+    },
+    {
+      "id": "27",
+      "nombre": "Ronda - la Magnesita",
+      "tiempo_espera": "17 min"
+    },
+    {
+      "id": "28",
+      "nombre": "Ronda - Bola Azul",
+      "tiempo_espera": "18 min"
+    },
+    {
+      "id": "29",
+      "nombre": "Ronda - Cruz Roja",
+      "tiempo_espera": "21 min"
+    },
+    {
+      "id": "30",
+      "nombre": "Ronda - Juzgados",
+      "tiempo_espera": "21 min"
+    },
+    {
+      "id": "31",
+      "nombre": "Sanidad",
+      "tiempo_espera": "23 min"
+    },
+    {
+      "id": "32",
+      "nombre": "Gregorio Marañón 45",
+      "tiempo_espera": "24 min"
+    },
+    {
+      "id": "478",
+      "nombre": "Rambla, Celia Viñas",
+      "tiempo_espera": "⇅ · Salida en 6 min"
+    },
+    {
+      "id": "478",
+      "nombre": "Rambla, Celia Viñas",
+      "tiempo_espera": "⇅ · Salida en 5 min"
+    },
+    {
+      "id": "420",
+      "nombre": "Federico García Lorca, 9",
+      "tiempo_espera": "7 min"
+    },
+    {
+      "id": "47",
+      "nombre": "Club Náutico",
+      "tiempo_espera": "13 min"
+    },
+    {
+      "id": "94",
+      "nombre": "Terrazas Almadrabillas",
+      "tiempo_espera": "14 min"
+    },
+    {
+      "id": "48",
+      "nombre": "San Miguel",
+      "tiempo_espera": "15 min"
+    },
+    {
+      "id": "49",
+      "nombre": "Villa García",
+      "tiempo_espera": "16 min"
+    },
+    {
+      "id": "133",
+      "nombre": "California",
+      "tiempo_espera": "18 min"
+    },
+    {
+      "id": "313",
+      "nombre": "Cabo de Gata 140",
+      "tiempo_espera": "18 min"
+    },
+    {
+      "id": "134",
+      "nombre": "Cabo de Gata - Zapillo",
+      "tiempo_espera": "19 min"
+    },
+    {
+      "id": "135",
+      "nombre": "Paseo Marítimo - el Palmeral",
+      "tiempo_espera": "20 min"
+    },
+    {
+      "id": "136",
+      "nombre": "Paseo Marítimo - Auditorio",
+      "tiempo_espera": "21 min"
+    },
+    {
+      "id": "137",
+      "nombre": "Paseo Marítimo - Residencia de Mayores",
+      "tiempo_espera": "22 min"
+    },
+    {
+      "id": "150",
+      "nombre": "Nueva Almería",
+      "tiempo_espera": "⇅ · 13 min"
+    },
+    {
+      "id": "150",
+      "nombre": "Nueva Almería",
+      "tiempo_espera": "⇅ · 13 min"
+    },
+    {
+      "id": "151",
+      "nombre": "Quinto Pino",
+      "tiempo_espera": "14 min"
+    },
+    {
+      "id": "152",
+      "nombre": "Auditorio",
+      "tiempo_espera": "16 min"
+    },
+    {
+      "id": "154",
+      "nombre": "Avenida Mediterráneo - Auditorio",
+      "tiempo_espera": "17 min"
+    },
+    {
+      "id": "511",
+      "nombre": "Avenida Mediterráneo - Adolfo Suárez",
+      "tiempo_espera": "18 min"
+    },
+    {
+      "id": "155",
+      "nombre": "Parque de las Familias",
+      "tiempo_espera": "19 min"
+    },
+    {
+      "id": "456",
+      "nombre": "Antonio Muñoz Zamora 4",
+      "tiempo_espera": "20 min"
+    },
+    {
+      "id": "432",
+      "nombre": "Antonio Muñoz Zamora 28",
+      "tiempo_espera": "22 min"
+    },
+    {
+      "id": "433",
+      "nombre": "Avenida Vega de Acá",
+      "tiempo_espera": "23 min"
+    },
+    {
+      "id": "454",
+      "nombre": "Vega de Acá - Camino de la Goleta",
+      "tiempo_espera": "24 min"
+    },
+    {
+      "id": "417",
+      "nombre": "Alcalde Santiago Martínez Cabrejas",
+      "tiempo_espera": "24 min"
+    },
+    {
+      "id": "483",
+      "nombre": "Espacio Alma",
+      "tiempo_espera": "25 min"
+    },
+    {
+      "id": "488",
+      "nombre": "Calle Acebo",
+      "tiempo_espera": "25 min"
+    },
+    {
+      "id": "388",
+      "nombre": "Estadio Mediterráneo - Centro",
+      "tiempo_espera": "2 min"
+    },
+    {
+      "id": "389",
+      "nombre": "Calle Manuel Azaña, 139",
+      "tiempo_espera": "6 min"
+    },
+    {
+      "id": "58",
+      "nombre": "Avenida Mediterráneo 298",
+      "tiempo_espera": "8 min"
+    },
+    {
+      "id": "59",
+      "nombre": "Avenida Mediterráneo - Carretera de Níjar",
+      "tiempo_espera": "8 min"
+    },
+    {
+      "id": "60",
+      "nombre": "Avenida Mediterráneo - San Luis",
+      "tiempo_espera": "9 min"
+    },
+    {
+      "id": "394",
+      "nombre": "Italia 11",
+      "tiempo_espera": "11 min"
+    },
+    {
+      "id": "392",
+      "nombre": "Italia - Parque",
+      "tiempo_espera": "13 min"
+    },
+    {
+      "id": "27",
+      "nombre": "Ronda - la Magnesita",
+      "tiempo_espera": "16 min"
+    },
+    {
+      "id": "28",
+      "nombre": "Ronda - Bola Azul",
+      "tiempo_espera": "17 min"
+    },
+    {
+      "id": "29",
+      "nombre": "Ronda - Cruz Roja",
+      "tiempo_espera": "20 min"
+    },
+    {
+      "id": "30",
+      "nombre": "Ronda - Juzgados",
+      "tiempo_espera": "21 min"
+    },
+    {
+      "id": "31",
+      "nombre": "Sanidad",
+      "tiempo_espera": "22 min"
+    },
+    {
+      "id": "32",
+      "nombre": "Gregorio Marañón 45",
+      "tiempo_espera": "23 min"
+    },
+    {
+      "id": "478",
+      "nombre": "Rambla, Celia Viñas",
+      "tiempo_espera": "⇅ · Salida en 5 min"
+    }
+  ]
+}
